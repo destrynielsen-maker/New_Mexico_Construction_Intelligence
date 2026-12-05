@@ -96,6 +96,12 @@ jobs:
         run: |
           [[ "$UPLOADED_ID" =~ ^[1-9][0-9]*$ ]]
           python scripts/verify-pages-snapshot.py --manifest "$RUNNER_TEMP/pages.json" archive "$RUNNER_TEMP/$ARCHIVE_DIR/artifact.tar" public
+      - name: Wait for verified artifact in deployment REST metadata
+        env:
+          ARTIFACT_NAME: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+          ARTIFACT_ID: ${{ steps.package.outputs.artifact_id }}
+        run: python scripts/wait-pages-artifact.py
+
       - name: Deploy Pages
         id: deployment
         uses: actions/deploy-pages@v4
