@@ -1,2 +1,14 @@
-# New_Mexico_Construction_Intelligence
-Official building-permit sources for New Mexico, with issuer-level coverage and source health.
+# New Mexico Construction Intelligence
+
+The first collector covers Las Cruces. City of Las Cruces records with an explicit issued date and the City's NEW permit type, limited to the residential and commercial record groups. Trade-only, changes, applications and other issuers are outside this first source.
+
+- [Dashboard](https://destrynielsen-maker.github.io/New_Mexico_Construction_Intelligence/)
+- [Permit JSON](https://destrynielsen-maker.github.io/New_Mexico_Construction_Intelligence/data/permits.json)
+- [Permit CSV](https://destrynielsen-maker.github.io/New_Mexico_Construction_Intelligence/data/permits.csv)
+- [Source health](https://destrynielsen-maker.github.io/New_Mexico_Construction_Intelligence/data/sources.json)
+- [Source health CSV](https://destrynielsen-maker.github.io/New_Mexico_Construction_Intelligence/data/source-health.csv)
+- [New construction RSS](https://destrynielsen-maker.github.io/New_Mexico_Construction_Intelligence/feeds/new-construction.xml)
+
+Read source health for the latest official issue date, last collection attempt, and last successful refresh. The dashboard shows issuer-level coverage. Stable identities use state, issuing jurisdiction, and the official permit number.
+
+Pull requests run read-only source checks. Production runs persist retained data and report collection failures without clearing history.

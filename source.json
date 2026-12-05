@@ -1,0 +1,32 @@
+{
+  "state": "NM",
+  "issuer": "Las Cruces",
+  "county": "Doña Ana County",
+  "attribution": "City of Las Cruces, Information Services BuildingPermits",
+  "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1",
+  "adapter": "arcgis",
+  "oid_field": "OBJECTID",
+  "id_field": "Permit_Number",
+  "date_field": "Issued_Date",
+  "date_format": "epoch_ms",
+  "date_timezone": "America/Denver",
+  "page_size": 1000,
+  "where": "Permit_Type = 'NEW' AND RecTypeGrp IN ('RESIDENTIAL','COMMERCIAL')",
+  "fields": {
+    "address": "Permit_Location",
+    "project_name": "Project",
+    "permit_type": "Permit_Type",
+    "valuation": "Project_Valuation",
+    "contractor": "Contractor_Business_Name"
+  },
+  "classification_field": "RecTypeGrp",
+  "classification_fallback": "OTHER",
+  "scope": "City of Las Cruces records with an explicit issued date and the City's NEW permit type, limited to the residential and commercial record groups. Trade-only, changes, applications and other issuers are outside this first source.",
+  "control": {
+    "id": "26CB0502467",
+    "date": "2026-11-24"
+  },
+  "classification_by_value": {
+    "COMMERCIAL": "COMMERCIAL"
+  }
+}
