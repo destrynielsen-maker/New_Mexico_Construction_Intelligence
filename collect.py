@@ -15,6 +15,8 @@ from urllib.request import Request, urlopen
 from xml.etree import ElementTree as ET
 from zoneinfo import ZoneInfo
 
+from rio_rancho import read_monthly_report
+
 
 USER_AGENT = "Construction Intelligence public building permit collector"
 FORMULA_PREFIXES = ("=", "+", "-", "@", "＝", "＋", "－", "＠")
@@ -272,9 +274,12 @@ def normalize(config, source, row, issued):
 
 def pull(config, start, end, civil_timezone):
     readers = {"arcgis": read_arcgis, "csv": read_csv}
-    loader = readers[config["adapter"]]
+    return normalize_rows(config, readers[config["adapter"]](config, start, end), start, end, civil_timezone)
+
+
+def normalize_rows(config, rows, start, end, civil_timezone):
     accepted = {}
-    for raw, source in loader(config, start, end):
+    for raw, source in rows:
         issued = official_date(raw[config["date_field"]], config, civil_timezone)
         if issued is None or not start <= issued <= end:
             continue
@@ -324,7 +329,7 @@ def latest(rows):
     return max((row["issue_date"] for row in rows.values()), default=None)
 
 
-def make_health(config, previous, retained, collected, start, end, now, error):
+def make_health(config, previous, retained, collected, coverage, end, now, error):
     latest_date = latest(retained)
     days_old = (end - date.fromisoformat(latest_date)).days if latest_date else None
     stale_days = config.get("freshness_days", 45)
@@ -343,8 +348,8 @@ def make_health(config, previous, retained, collected, start, end, now, error):
         "last_successful_refresh": previous.get("last_successful_refresh") if error else now,
         "latest_official_record_date": latest_date,
         "latest_collected_record_date": previous.get("latest_collected_record_date") if error else latest(collected),
-        "coverage_start": previous.get("coverage_start") if error else start.isoformat(),
-        "coverage_end": previous.get("coverage_end") if error else end.isoformat(),
+        "coverage_start": previous.get("coverage_start") if error else coverage[0].isoformat(),
+        "coverage_end": previous.get("coverage_end") if error else coverage[1].isoformat(),
         "collected_count": None if error else len(collected),
         "retained_count": len(retained),
         "limitation": f"{config['scope']} Latest collection failed. {error}" if error else config["scope"],
@@ -436,9 +441,17 @@ def run(config, data, public, as_of=None, acceptance=False, timestamp=None):
         start = end - timedelta(days=source.get("window_days", 90) - 1)
         retained = {key: row for key, row in history.items() if row["issuer"] == issuer}
         error = None
+        coverage = (start, end)
         try:
-            collected = pull(source, start, end, civil_timezone)
-            check_controls(source, collected, start, end)
+            if source["adapter"] == "rio_rancho_xlsx":
+                source_rows, report_start, report_end = read_monthly_report(
+                    source["source_url"], request, start, end,
+                )
+                coverage = (report_start, report_end)
+                collected = normalize_rows(source, source_rows, *coverage, civil_timezone)
+            else:
+                collected = pull(source, start, end, civil_timezone)
+            check_controls(source, collected, *coverage)
         except (OSError, KeyError, ValueError, RuntimeError, csv.Error) as failure:
             if acceptance or not history_path.is_file():
                 raise RuntimeError(f"Official collection failed for {issuer}: {failure}") from failure
@@ -448,7 +461,7 @@ def run(config, data, public, as_of=None, acceptance=False, timestamp=None):
         history.update(issuer_history)
         source_health.append(make_health(
             source, previous_health.get(issuer, {}), issuer_history, collected,
-            start, end, attempted, error,
+            coverage, end, attempted, error,
         ))
     rows = sorted(history.values(), key=lambda item: (item["issue_date"], item["key"]), reverse=True)
     publish(public, data, config, rows, source_health)
