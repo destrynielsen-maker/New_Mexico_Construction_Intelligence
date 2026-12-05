@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T22:55:43+00:00",
+  "generated_at": "2026-12-05T23:01:00+00:00",
   "sources": [
     {
       "state": "NM",
@@ -10,8 +10,8 @@
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1",
       "status": "successful",
       "freshness": "fresh",
-      "last_attempt_at": "2026-12-05T22:55:43+00:00",
-      "last_successful_refresh": "2026-12-05T22:55:43+00:00",
+      "last_attempt_at": "2026-12-05T23:01:00+00:00",
+      "last_successful_refresh": "2026-12-05T23:01:00+00:00",
       "latest_official_record_date": "2026-11-24",
       "latest_collected_record_date": "2026-11-24",
       "coverage_start": "2026-09-07",
@@ -28,8 +28,8 @@
       "source_url": "https://data.cabq.gov/business/buildingpermits/BuildingPermitsCABQ-en-us.csv",
       "status": "successful",
       "freshness": "fresh",
-      "last_attempt_at": "2026-12-05T22:55:43+00:00",
-      "last_successful_refresh": "2026-12-05T22:55:43+00:00",
+      "last_attempt_at": "2026-12-05T23:01:00+00:00",
+      "last_successful_refresh": "2026-12-05T23:01:00+00:00",
       "latest_official_record_date": "2026-12-02",
       "latest_collected_record_date": "2026-12-02",
       "coverage_start": "2026-09-07",
@@ -37,6 +37,24 @@
       "collected_count": 10,
       "retained_count": 10,
       "limitation": "Partial coverage. City of Albuquerque CSV records with an official issue date, an issued, complete or expired status, the Residential - New Construction label and explicit new single-family dwelling scope. Reissues, accessory units, sheds, other work and other issuers are outside this source's scope."
+    },
+    {
+      "state": "NM",
+      "issuer": "Rio Rancho",
+      "record_kind": "building_permit",
+      "source_name": "City of Rio Rancho, Monthly Construction Starts",
+      "source_url": "https://www.rrnm.gov/2088/Construction-Start-Info",
+      "status": "successful",
+      "freshness": "fresh",
+      "last_attempt_at": "2026-12-05T23:01:00+00:00",
+      "last_successful_refresh": "2026-12-05T23:01:00+00:00",
+      "latest_official_record_date": "2026-11-30",
+      "latest_collected_record_date": "2026-11-30",
+      "coverage_start": "2026-11-01",
+      "coverage_end": "2026-11-30",
+      "collected_count": 18,
+      "retained_count": 18,
+      "limitation": "Partial monthly coverage. City of Rio Rancho building permits from the latest published Single-Family Residential Starts worksheet, using the official issue date. The permit identifier combines the City's displayed Permit Year and Permit Number. Additions, trade permits, commercial and multifamily sheets are outside the collector scope. The report tracks permit issuance."
     }
   ],
   "source_health": [
@@ -48,8 +66,8 @@
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1",
       "status": "successful",
       "freshness": "fresh",
-      "last_attempt_at": "2026-12-05T22:55:43+00:00",
-      "last_successful_refresh": "2026-12-05T22:55:43+00:00",
+      "last_attempt_at": "2026-12-05T23:01:00+00:00",
+      "last_successful_refresh": "2026-12-05T23:01:00+00:00",
       "latest_official_record_date": "2026-11-24",
       "latest_collected_record_date": "2026-11-24",
       "coverage_start": "2026-09-07",
@@ -66,8 +84,8 @@
       "source_url": "https://data.cabq.gov/business/buildingpermits/BuildingPermitsCABQ-en-us.csv",
       "status": "successful",
       "freshness": "fresh",
-      "last_attempt_at": "2026-12-05T22:55:43+00:00",
-      "last_successful_refresh": "2026-12-05T22:55:43+00:00",
+      "last_attempt_at": "2026-12-05T23:01:00+00:00",
+      "last_successful_refresh": "2026-12-05T23:01:00+00:00",
       "latest_official_record_date": "2026-12-02",
       "latest_collected_record_date": "2026-12-02",
       "coverage_start": "2026-09-07",
@@ -75,6 +93,24 @@
       "collected_count": 10,
       "retained_count": 10,
       "limitation": "Partial coverage. City of Albuquerque CSV records with an official issue date, an issued, complete or expired status, the Residential - New Construction label and explicit new single-family dwelling scope. Reissues, accessory units, sheds, other work and other issuers are outside this source's scope."
+    },
+    {
+      "state": "NM",
+      "issuer": "Rio Rancho",
+      "record_kind": "building_permit",
+      "source_name": "City of Rio Rancho, Monthly Construction Starts",
+      "source_url": "https://www.rrnm.gov/2088/Construction-Start-Info",
+      "status": "successful",
+      "freshness": "fresh",
+      "last_attempt_at": "2026-12-05T23:01:00+00:00",
+      "last_successful_refresh": "2026-12-05T23:01:00+00:00",
+      "latest_official_record_date": "2026-11-30",
+      "latest_collected_record_date": "2026-11-30",
+      "coverage_start": "2026-11-01",
+      "coverage_end": "2026-11-30",
+      "collected_count": 18,
+      "retained_count": 18,
+      "limitation": "Partial monthly coverage. City of Rio Rancho building permits from the latest published Single-Family Residential Starts worksheet, using the official issue date. The permit identifier combines the City's displayed Permit Year and Permit Number. Additions, trade permits, commercial and multifamily sheets are outside the collector scope. The report tracks permit issuance."
     }
   ]
 }
