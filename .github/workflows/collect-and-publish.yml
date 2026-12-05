@@ -49,7 +49,7 @@ jobs:
       cancel-in-progress: false
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deploy_retry.outputs.page_url || steps.deploy_first.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -96,20 +96,25 @@ jobs:
         run: |
           [[ "$UPLOADED_ID" =~ ^[1-9][0-9]*$ ]]
           python scripts/verify-pages-snapshot.py --manifest "$RUNNER_TEMP/pages.json" archive "$RUNNER_TEMP/$ARCHIVE_DIR/artifact.tar" public
-      - name: Wait for verified artifact in deployment REST metadata
-        env:
-          ARTIFACT_NAME: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
-          ARTIFACT_ID: ${{ steps.package.outputs.artifact_id }}
-        run: python scripts/wait-pages-artifact.py
-
       - name: Deploy Pages
-        id: deployment
+        id: deploy_first
+        continue-on-error: true
         uses: actions/deploy-pages@v4
         with:
           artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Allow Pages artifact metadata to propagate
+        if: steps.deploy_first.outcome == 'failure'
+        run: sleep 25
+      - name: Retry official Pages deployment
+        id: deploy_retry
+        if: steps.deploy_first.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+
       - name: Verify exact assets on live Pages
         env:
-          PAGES_URL: ${{ steps.deployment.outputs.page_url }}
+          PAGES_URL: ${{ steps.deploy_retry.outputs.page_url || steps.deploy_first.outputs.page_url }}
         run: |
           expected="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/"
           python scripts/verify-pages-snapshot.py --manifest "$RUNNER_TEMP/pages.json" live "$PAGES_URL" "$expected" "$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
