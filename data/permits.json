@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "state": "NM",
-  "generated_at": "2026-12-05T21:30:58+00:00",
+  "generated_at": "2026-12-05T22:38:21+00:00",
   "permits": [
     {
       "key": "NM:LAS CRUCES:26CB0502467",
@@ -29,7 +29,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726CB0502467%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -58,7 +58,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506547%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -87,7 +87,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505586%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -116,7 +116,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506356%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -145,7 +145,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506359%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -174,7 +174,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506357%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -203,7 +203,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506354%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -232,7 +232,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506352%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -261,7 +261,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506351%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -290,7 +290,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506337%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -319,7 +319,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506335%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -348,7 +348,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506358%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -377,7 +377,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506336%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -406,7 +406,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506334%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -435,7 +435,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506653%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -464,7 +464,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506651%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -493,7 +493,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506648%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -522,7 +522,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506607%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -551,7 +551,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506606%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -580,7 +580,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506601%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -609,7 +609,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506537%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -638,7 +638,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506534%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -667,7 +667,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506522%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -696,7 +696,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505144%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -725,7 +725,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505137%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -754,7 +754,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505100%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -783,7 +783,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505008%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -812,7 +812,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505005%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -841,7 +841,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505000%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -870,7 +870,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506511%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -899,7 +899,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506330%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -928,7 +928,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506294%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -957,7 +957,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506289%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -986,7 +986,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506453%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1015,7 +1015,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506451%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1044,7 +1044,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505795%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1073,7 +1073,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0504632%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1102,7 +1102,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506038%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1131,7 +1131,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506033%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1160,7 +1160,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506024%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1189,7 +1189,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505778%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1218,7 +1218,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505413%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1247,7 +1247,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0504790%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1276,7 +1276,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506237%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1305,7 +1305,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505684%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1334,7 +1334,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0504633%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1363,7 +1363,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726CB5005147%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1392,7 +1392,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506028%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1421,7 +1421,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506027%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1450,7 +1450,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505687%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1479,7 +1479,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726CB0505543%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1508,7 +1508,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506023%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1537,7 +1537,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505699%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1566,7 +1566,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506032%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1595,7 +1595,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505004%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1624,7 +1624,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0504993%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1653,7 +1653,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0504992%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1682,7 +1682,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0504965%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1711,7 +1711,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505690%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1740,7 +1740,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505689%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1769,7 +1769,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505675%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1798,7 +1798,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0506030%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1827,7 +1827,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505688%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1856,7 +1856,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505686%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1885,7 +1885,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505685%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1914,7 +1914,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505674%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1943,7 +1943,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505673%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -1972,7 +1972,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505672%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2001,7 +2001,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505671%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2030,7 +2030,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505727%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2059,7 +2059,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726CB0503305%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2088,7 +2088,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726CB0500527%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2117,7 +2117,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505963%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2146,7 +2146,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505948%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2175,7 +2175,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505255%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2204,7 +2204,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505254%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2233,7 +2233,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505914%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2262,7 +2262,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505897%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2291,7 +2291,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505877%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2320,7 +2320,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505805%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2349,7 +2349,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505637%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2378,7 +2378,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505501%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2407,7 +2407,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505498%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2436,7 +2436,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505497%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2465,7 +2465,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505801%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2494,7 +2494,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505799%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2523,7 +2523,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505788%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2552,7 +2552,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505780%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2581,7 +2581,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0504913%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2610,7 +2610,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505596%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2639,7 +2639,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505635%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2668,7 +2668,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505629%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2697,7 +2697,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505618%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2726,7 +2726,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505615%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2755,7 +2755,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505613%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2784,7 +2784,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505612%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2813,7 +2813,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505604%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2842,7 +2842,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505559%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2871,7 +2871,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505574%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2900,7 +2900,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505215%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2929,7 +2929,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505577%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2958,7 +2958,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505576%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -2987,7 +2987,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505554%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3016,7 +3016,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505552%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3045,7 +3045,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505550%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3074,7 +3074,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505432%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3103,7 +3103,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0504473%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3132,7 +3132,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0504631%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3161,7 +3161,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0504475%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3190,7 +3190,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0504474%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3219,7 +3219,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505257%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3248,7 +3248,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505253%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3277,7 +3277,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505252%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3306,7 +3306,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505251%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3335,7 +3335,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505250%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3364,7 +3364,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505248%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3393,7 +3393,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505246%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3422,7 +3422,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505245%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3451,7 +3451,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505244%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3480,7 +3480,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505243%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3509,7 +3509,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505465%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3538,7 +3538,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505457%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3567,7 +3567,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505456%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3596,7 +3596,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505436%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3625,7 +3625,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505435%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3654,7 +3654,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505421%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3683,7 +3683,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505418%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3712,7 +3712,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505365%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3741,7 +3741,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505145%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3770,7 +3770,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505143%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3799,7 +3799,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505141%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3828,7 +3828,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505139%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3857,7 +3857,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505138%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3886,7 +3886,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505099%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3915,7 +3915,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505098%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3944,7 +3944,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505094%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -3973,7 +3973,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505093%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -4002,7 +4002,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505092%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -4031,7 +4031,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505090%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -4060,7 +4060,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505003%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -4089,7 +4089,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505002%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -4118,7 +4118,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505001%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -4147,7 +4147,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0504991%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -4176,7 +4176,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0504525%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -4205,7 +4205,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0503465%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -4234,7 +4234,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505375%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -4263,7 +4263,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505373%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -4292,7 +4292,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505371%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -4321,7 +4321,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505369%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -4350,7 +4350,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505326%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -4379,7 +4379,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505325%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -4408,7 +4408,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0504982%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -4437,7 +4437,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0504981%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -4466,7 +4466,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0504978%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -4495,7 +4495,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0504977%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -4524,7 +4524,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0504966%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -4553,7 +4553,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0504603%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -4582,7 +4582,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0504789%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -4611,7 +4611,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505317%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -4640,7 +4640,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505310%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -4669,7 +4669,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505264%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -4698,7 +4698,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0505262%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     },
     {
@@ -4727,7 +4727,7 @@
       "source_name": "City of Las Cruces, Information Services BuildingPermits",
       "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1/query?f=pjson&where=Permit_Number+%3D+%2726RB0504630%27&outFields=Contractor_Business_Name%2CIssued_Date%2COBJECTID%2CPermit_Location%2CPermit_Number%2CPermit_Type%2CProject%2CProject_Valuation%2CRecTypeGrp&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:58+00:00",
-      "last_observed_at": "2026-12-05T21:30:58+00:00",
+      "last_observed_at": "2026-12-05T22:38:21+00:00",
       "revisions": []
     }
   ]
