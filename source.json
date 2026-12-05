@@ -28,5 +28,59 @@
   },
   "classification_by_value": {
     "COMMERCIAL": "COMMERCIAL"
-  }
+  },
+  "additional_sources": [
+    {
+      "state": "NM",
+      "issuer": "Albuquerque",
+      "city": "Albuquerque",
+      "attribution": "City of Albuquerque, ABQ Data Building Permits",
+      "source_url": "https://data.cabq.gov/business/buildingpermits/BuildingPermitsCABQ-en-us.csv",
+      "adapter": "csv",
+      "id_field": "ApplicationPermitNumber",
+      "date_field": "IssueDate",
+      "date_format": "%Y%m%d",
+      "date_timezone": "America/Denver",
+      "filter_values": {
+        "TypeofWork": [
+          "Building Residential"
+        ],
+        "Status": [
+          "Issued",
+          "Complete",
+          "Expired"
+        ]
+      },
+      "include_patterns": {
+        "Description": "(?is)^\\(building residential\\)\\s+residential\\s*-\\s*new construction\\s*\\([^)]*\\)\\s*:.*\\b(?:new\\s+(?:residential\\s+)?single[\\s-]+family\\s+(?:residen(?:ce|t)|home|house|dwelling|building)|new\\s+residential\\s+single[\\s-]+unit\\s+dwelling|single[\\s-]+family\\s+residen(?:ce|t)\\s+new\\s+building)\\b"
+      },
+      "exclude_patterns": {
+        "Description": "(?i)\\b(?:reissu(?:e|ed|ance|ing)|adu|casita|accessory dwelling unit|previously issued|previously permitted|expired permit|replacement permit|retaining wall|fire rebuild)\\b"
+      },
+      "address_parts": [
+        "SiteNumber",
+        "SiteStreet",
+        "SiteStreetType",
+        "SiteStreetDirectional"
+      ],
+      "fields": {
+        "description": "Description",
+        "permit_type": "TypeofWork",
+        "source_status": "Status",
+        "contractor": "ContractorName",
+        "valuation": "PlanCheckValuation",
+        "units": "NumberOfUnits"
+      },
+      "classification_fallback": "SINGLE_FAMILY",
+      "scope": "Partial coverage. City of Albuquerque CSV records with an official issue date, an issued, complete or expired status, the Residential - New Construction label and explicit new single-family dwelling scope. Reissues, accessory units, sheds, other work and other issuers are outside this source's scope.",
+      "control": {
+        "id": "BPR-2026-01052",
+        "date": "2026-12-02"
+      },
+      "excluded_ids": [
+        "BPR-2026-00997",
+        "BPR-2026-01059"
+      ]
+    }
+  ]
 }
