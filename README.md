@@ -1,6 +1,9 @@
 # New Mexico Construction Intelligence
 
-The first collector covers Las Cruces. City of Las Cruces records with an explicit issued date and the City's NEW permit type, limited to the residential and commercial record groups. Trade-only, changes, applications and other issuers are outside this first source.
+- **Las Cruces** covers City records with an explicit issue date and the City's NEW permit type, limited to the residential and commercial record groups.
+- **Albuquerque** covers a subset of City records with an explicit issue date, the City's Residential - New Construction label, and a description that confirms new single-family dwelling scope. Reissues, accessory structures, accessory dwelling units, multifamily, commercial, and ambiguous descriptions fall outside this coverage.
+
+Albuquerque evidence comes from the [City's Building Permits CSV](https://data.cabq.gov/business/buildingpermits/BuildingPermitsCABQ-en-us.csv). Match the permit in ApplicationPermitNumber and read IssueDate in YYYYMMDD format. The exported valuation is the City's plan-check valuation when populated.
 
 - [Dashboard](https://destrynielsen-maker.github.io/New_Mexico_Construction_Intelligence/)
 - [Permit JSON](https://destrynielsen-maker.github.io/New_Mexico_Construction_Intelligence/data/permits.json)
