@@ -1,0 +1,18 @@
+{
+  "state": "NM",
+  "issuer": "Las Cruces",
+  "record_kind": "building_permit",
+  "source_name": "City of Las Cruces, Information Services BuildingPermits",
+  "source_url": "https://maps.las-cruces.org/gis/rest/services/Information_Services/MapServer/1",
+  "status": "successful",
+  "freshness": "fresh",
+  "last_attempt_at": "2026-12-05T21:30:58+00:00",
+  "last_successful_refresh": "2026-12-05T21:30:58+00:00",
+  "latest_official_record_date": "2026-11-24",
+  "latest_collected_record_date": "2026-11-24",
+  "coverage_start": "2026-09-07",
+  "coverage_end": "2026-12-05",
+  "collected_count": 163,
+  "retained_count": 163,
+  "limitation": "City of Las Cruces records with an explicit issued date and the City's NEW permit type, limited to the residential and commercial record groups. Trade-only, changes, applications and other issuers are outside this first source."
+}
