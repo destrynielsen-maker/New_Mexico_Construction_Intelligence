@@ -21,7 +21,7 @@
   },
   "classification_field": "RecTypeGrp",
   "classification_fallback": "OTHER",
-  "scope": "City of Las Cruces records with an explicit issued date and the City's NEW permit type, limited to the residential and commercial record groups. Trade-only, changes, applications and other issuers are outside this first source.",
+  "scope": "City of Las Cruces records with an explicit issued date and the City's NEW permit type, limited to the residential and commercial record groups. Trade-only, changes, applications and other issuers are outside this first source. Single-family use is labeled only when the City residential record group, proposed-use group and explicit proposed use all agree. Other residential use stays unclassified.",
   "control": {
     "id": "26CB0502467",
     "date": "2026-11-24"
@@ -107,5 +107,10 @@
         "date": "2026-11-30"
       }
     }
-  ]
+  ],
+  "single_family_use": {
+    "RecTypeGrp": "RESIDENTIAL",
+    "PropUseGrp": "SINGLE FAMILY DWELLING",
+    "Proposed_Use": "Single Family Dwelling"
+  }
 }
