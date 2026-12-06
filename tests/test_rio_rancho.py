@@ -78,7 +78,8 @@ class RioRanchoTests(unittest.TestCase):
             parse_report(monthly_workbook(total="3"))
 
     def test_monthly_coverage_and_failed_refresh_retain_verified_issues(self):
-        source = collect.load_json(Path(collect.__file__).with_name("source.json"), {})["additional_sources"][-1]
+        sources = collect.load_json(Path(collect.__file__).with_name("source.json"), {})["additional_sources"]
+        source = next(config for config in sources if config["issuer"] == "Rio Rancho")
         with TemporaryDirectory() as directory:
             root = Path(directory)
             data, public = root / "data", root / "public"
