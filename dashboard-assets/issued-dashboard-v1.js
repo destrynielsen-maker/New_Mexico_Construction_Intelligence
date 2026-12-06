@@ -65,6 +65,14 @@
   }
 
   function permitType(record) {
+    if (record.issuer === 'Las Cruces' && record.permit_type === 'NEW') {
+      const scope = {
+        SINGLE_FAMILY: 'New single-family dwelling',
+        COMMERCIAL: 'New commercial building',
+        OTHER: 'New building (subtype unverified)'
+      };
+      return scope[record.classification] || record.permit_type;
+    }
     return record.permit_type || record.classification || 'Unknown';
   }
 

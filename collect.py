@@ -119,7 +119,7 @@ def official_date(value, config, civil_timezone):
     return datetime.strptime(str(value).strip(), date_format).date()
 
 
-def configured_fields(config):
+def configured_fields(config, extra_fields=()):
     return sorted(set(filter(None, [
         config["id_field"],
         config["date_field"],
@@ -130,6 +130,7 @@ def configured_fields(config):
         *config.get("include_patterns", {}),
         *config.get("exclude_patterns", {}),
         *config.get("address_parts", []),
+        *extra_fields,
     ])))
 
 
@@ -161,7 +162,7 @@ def read_arcgis(config, start, end):
     for offset in range(0, count, limit):
         result = arcgis(
             source, where=where, returnGeometry="false",
-            outFields=",".join(configured_fields(config)),
+            outFields=",".join(configured_fields(config, config.get("single_family_use", {}))),
             orderByFields=f"{oid_field} ASC", resultOffset=offset, resultRecordCount=limit,
         )
         page = [feature["attributes"] for feature in result["features"]]
@@ -204,14 +205,14 @@ def read_csv(config, start, end):
     return records
 
 
-def detail_url(config, link, number):
+def detail_url(config, link, number, evidence_fields=()):
     if config["adapter"] != "arcgis":
         return link
     safe_number = number.replace("'", "''")
     params = {
         "f": "pjson",
         "where": f"{config['id_field']} = '{safe_number}'",
-        "outFields": ",".join(configured_fields(config)),
+        "outFields": ",".join(configured_fields(config, evidence_fields)),
         "returnGeometry": "false",
     }
     return f"{link.rstrip('/')}/query?{urlencode(params)}"
@@ -253,6 +254,13 @@ def normalize(config, source, row, issued):
     classification = config.get("classification_by_value", {}).get(
         cl_value, config.get("classification_fallback")
     )
+    single_family_use = config.get("single_family_use", {})
+    evidence_fields = ()
+    if single_family_use and all(
+        usable(row.get(field)) == expected for field, expected in single_family_use.items()
+    ):
+        classification = "SINGLE_FAMILY"
+        evidence_fields = single_family_use
     return {
         "key": f"{state}:{issuer.upper()}:{number.upper()}",
         "state": state,
@@ -268,7 +276,7 @@ def normalize(config, source, row, issued):
         "classification": classification,
         **facts,
         "source_name": config["attribution"],
-        "source_url": detail_url(config, source, number),
+        "source_url": detail_url(config, source, number, evidence_fields),
     }
 
 

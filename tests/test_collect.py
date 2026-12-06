@@ -48,6 +48,28 @@ class FirstSourceTests(unittest.TestCase):
         with self.assertRaisesRegex(RuntimeError, "Conflicting official rows"):
             collect.pull(config, start, end, timezone.utc)
 
+    def test_single_family_requires_agreeing_official_use_fields(self):
+        config = dict(
+            self.config,
+            classification_field="GROUP",
+            classification_by_value={"COMMERCIAL": "COMMERCIAL"},
+            classification_fallback="OTHER",
+            single_family_use={"GROUP": "RESIDENTIAL", "USE_GROUP": "SINGLE FAMILY", "USE": "Single Family"},
+        )
+        partial = {"ID": "P-1", "NAME": "Project", "GROUP": "RESIDENTIAL", "USE_GROUP": "SINGLE FAMILY"}
+        issued = date(2026, 12, 1)
+        source = config["source_url"]
+        unconfirmed = collect.normalize(config, source, partial, issued)
+        confirmed = collect.normalize(config, source, dict(partial, USE="Single Family"), issued)
+        commercial = collect.normalize(config, source, dict(partial, GROUP="COMMERCIAL", USE="Single Family"), issued)
+        self.assertEqual(unconfirmed["classification"], "OTHER")
+        self.assertEqual(confirmed["classification"], "SINGLE_FAMILY")
+        self.assertEqual(commercial["classification"], "COMMERCIAL")
+        self.assertEqual(confirmed["key"], unconfirmed["key"])
+        self.assertEqual(confirmed["issue_date"], unconfirmed["issue_date"])
+        self.assertIn("USE_GROUP", confirmed["source_url"])
+        self.assertNotIn("USE_GROUP", unconfirmed["source_url"])
+
     @patch("collect.arcgis")
     def test_arcgis_count_reconciles_and_checks_all_pages(self, arcgis):
         config = dict(self.config, page_size=2)
