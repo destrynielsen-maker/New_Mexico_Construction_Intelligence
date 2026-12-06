@@ -106,6 +106,33 @@
         "id": "26-10311",
         "date": "2026-11-30"
       }
+    },
+    {
+      "state": "NM",
+      "issuer": "Santa Fe",
+      "city": "Santa Fe",
+      "county": "Santa Fe County",
+      "attribution": "City of Santa Fe, Public Citizen Self Service",
+      "source_url": "https://santafenm-energovpub.tylerhost.net/apps/selfservice/SantaFeNMProd#/search",
+      "adapter": "santa_fe_guest",
+      "id_field": "CaseNumber",
+      "date_field": "IssueDate",
+      "date_format": "iso",
+      "date_timezone": "America/Denver",
+      "window_days": 45,
+      "fields": {
+        "address": "AddressDisplay",
+        "project_name": "ProjectName",
+        "description": "Description",
+        "permit_type": "CaseType",
+        "source_status": "CaseStatus"
+      },
+      "classification_fallback": "SINGLE_FAMILY",
+      "scope": "Partial City of Santa Fe coverage. The public issue-date search is limited to New Single Family Detached Dwelling Unit records with the Single Family Detached work class and the City's explicit Issued status and issue date. Held applications, other permit types and statuses, and Santa Fe County's unincorporated jurisdiction are outside this collector.",
+      "control": {
+        "id": "2026-52944-BLDR",
+        "date": "2026-11-30"
+      }
     }
   ],
   "single_family_use": {

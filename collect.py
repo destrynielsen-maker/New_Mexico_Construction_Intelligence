@@ -16,6 +16,7 @@ from xml.etree import ElementTree as ET
 from zoneinfo import ZoneInfo
 
 from rio_rancho import read_monthly_report
+from santa_fe import read_santa_fe
 
 
 USER_AGENT = "Construction Intelligence public building permit collector"
@@ -281,7 +282,7 @@ def normalize(config, source, row, issued):
 
 
 def pull(config, start, end, civil_timezone):
-    readers = {"arcgis": read_arcgis, "csv": read_csv}
+    readers = {"arcgis": read_arcgis, "csv": read_csv, "santa_fe_guest": read_santa_fe}
     return normalize_rows(config, readers[config["adapter"]](config, start, end), start, end, civil_timezone)
 
 
