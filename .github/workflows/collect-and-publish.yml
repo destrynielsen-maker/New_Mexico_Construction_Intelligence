@@ -37,6 +37,8 @@ jobs:
         run: python collect.py --acceptance --data "$RUNNER_TEMP/permit-data" --public "$RUNNER_TEMP/permit-public"
       - name: Verify San Juan County scope and failed-refresh preservation
         if: github.head_ref == 'collector/san-juan-county-issued'
+        env:
+          PYTHONPATH: .
         shell: python
         run: |
           from pathlib import Path
