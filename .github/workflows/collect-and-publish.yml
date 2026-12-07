@@ -28,6 +28,29 @@ jobs:
           python-version: '3.12'
       - name: Test replay and failure behavior
         run: python -m unittest discover -s tests -v
+      - name: Check out the retained main snapshot separately
+        if: github.head_ref == 'fix/new-mexico-publish-current-history'
+        uses: actions/checkout@v4
+        with:
+          ref: refs/heads/main
+          path: .queued-publish-checkout
+          persist-credentials: false
+      - name: Verify the queued publisher can see retained main history
+        if: github.head_ref == 'fix/new-mexico-publish-current-history'
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          head="$(git -C .queued-publish-checkout rev-parse HEAD)"
+          test "$head" = "$(git -C .queued-publish-checkout rev-parse refs/remotes/origin/main)"
+          python - "$head" <<'PY'
+          import json
+          from pathlib import Path
+          import sys
+
+          permits = json.loads(Path(".queued-publish-checkout/data/permits.json").read_text())["permits"]
+          county = {row["permit_id"] for row in permits if row["issuer"] == "San Juan County"}
+          assert {"26-11-002-NEWR", "26-10-002-NEWR", "26-11-001-NEWR", "26-10-003-NEWR"} <= county
+          print(f"Current main {sys.argv[1]} initialized the publisher with {len(permits)} retained permits.")
+          PY
       - name: Seed isolated San Juan County acceptance from current history
         if: github.head_ref == 'collector/san-juan-county-issued'
         run: |
@@ -105,6 +128,9 @@ jobs:
       url: ${{ steps.deploy_retry.outputs.page_url || steps.deploy_first.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          # An earlier publish can persist history while this job is queued.
+          ref: refs/heads/main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
