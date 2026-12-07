@@ -133,6 +133,30 @@
         "id": "2026-52944-BLDR",
         "date": "2026-11-30"
       }
+    },
+    {
+      "state": "NM",
+      "issuer": "San Juan County",
+      "county": "San Juan County",
+      "attribution": "San Juan County, public SmartGov permit search",
+      "source_url": "https://co-sanjuan-nm.smartgovcommunity.com/ApplicationPublic/ApplicationSearchAdvanced",
+      "adapter": "san_juan_guest",
+      "id_field": "number",
+      "date_field": "issue",
+      "date_format": "iso",
+      "date_timezone": "America/Denver",
+      "window_days": 45,
+      "fields": {
+        "address": "address",
+        "permit_type": "permit_type",
+        "source_status": "status"
+      },
+      "classification_fallback": "RESIDENTIAL",
+      "scope": "Partial San Juan County coverage. Official issue dates and the dedicated Residential Building New Construction permit type are verified through the latest 45 days of the County's public search. Dwelling subtype and unit count are unverified. Additions, alterations, accessory structures, other permit types, and permits issued by the City of Farmington are outside this collector.",
+      "control": {
+        "id": "26-11-002-NEWR",
+        "date": "2026-11-10"
+      }
     }
   ],
   "single_family_use": {

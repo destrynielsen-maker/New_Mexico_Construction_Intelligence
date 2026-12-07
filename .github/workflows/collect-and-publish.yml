@@ -28,8 +28,59 @@ jobs:
           python-version: '3.12'
       - name: Test replay and failure behavior
         run: python -m unittest discover -s tests -v
+      - name: Seed isolated San Juan County acceptance from current history
+        if: github.head_ref == 'collector/san-juan-county-issued'
+        run: |
+          mkdir -p "$RUNNER_TEMP/permit-data"
+          cp data/permits.json data/source-health.json "$RUNNER_TEMP/permit-data/"
       - name: Verify official control and reconcile output
         run: python collect.py --acceptance --data "$RUNNER_TEMP/permit-data" --public "$RUNNER_TEMP/permit-public"
+      - name: Verify San Juan County scope and failed-refresh preservation
+        if: github.head_ref == 'collector/san-juan-county-issued'
+        shell: python
+        run: |
+          from pathlib import Path
+          from shutil import copytree
+          from unittest.mock import patch
+          from xml.etree import ElementTree
+          import os
+          import collect
+
+          work = Path(os.environ["RUNNER_TEMP"])
+          data = work / "permit-data"
+          public = work / "permit-public"
+          prior = collect.load_json(Path("data/permits.json"), {})["permits"]
+          accepted = collect.load_json(data / "permits.json", {})["permits"]
+          accepted_keys = {row["key"] for row in accepted}
+          assert {row["key"] for row in prior} <= accepted_keys
+          county = {row["permit_number"]: row for row in accepted if row["issuer"] == "San Juan County"}
+          expected = {"26-11-002-NEWR": "2026-11-10", "26-10-002-NEWR": "2026-11-09",
+                      "26-11-001-NEWR": "2026-11-09", "26-10-003-NEWR": "2026-11-03"}
+          assert expected.items() <= {id: row["issue_date"] for id, row in county.items()}.items()
+          assert all(row["classification"] == "RESIDENTIAL" and row["units"] is None
+                     and row["source_url"].startswith("https://co-sanjuan-nm.smartgovcommunity.com/") for row in county.values())
+          county_keys = {p["key"] for p in county.values()}
+
+          def rss(name, directory=public):
+              root = ElementTree.parse(directory / "feeds" / (name + ".xml"))
+              return {item.findtext("guid"): item.findtext("pubDate") for item in root.findall("./channel/item")}
+
+          issuance_feed = rss("new-construction")
+          assert county_keys <= issuance_feed.keys() and county_keys.isdisjoint(rss("single-family"))
+          county_config = collect.configured_sources(collect.load_json(Path("source.json"), {}))[-1]
+          assert county_config["issuer"] == "San Juan County"
+          initial = next(row for row in collect.load_json(public / "data" / "sources.json", {})["sources"]
+                         if row["issuer"] == "San Juan County")
+          failed_data = work / "failed-permit-data"
+          failed_public = work / "failed-permit-public"
+          copytree(data, failed_data)
+          with patch("collect.read_san_juan", side_effect=RuntimeError("simulated source failure")):
+              failed = collect.run(county_config, failed_data, failed_public)
+          assert failed["status"] == "failed" and failed["retained_count"] == len(county)
+          assert failed["last_successful_refresh"] == initial["last_successful_refresh"]
+          assert collect.load_json(failed_data / "permits.json", {})["permits"] == accepted
+          assert rss("new-construction", failed_public) == issuance_feed
+          print({"county_permits": len(county), "controls": expected, "prior_retained": len(prior)})
 
       - name: Verify representative archive without deploying
         run: |
