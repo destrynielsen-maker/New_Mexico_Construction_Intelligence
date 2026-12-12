@@ -423,7 +423,7 @@ def publish(public, data, config, rows, health):
     write_text(public / "index.html", dashboard.read_text(encoding="utf-8"))
     assets = dashboard.with_name("dashboard-assets")
     for name in (
-        "permit-appearance-v1.js", "permit-ui-v1.css", "permit-ui-v1.js", "issued-dashboard-v1.js",
+        "permit-appearance-v1.js", "permit-ui-v1.css", "permit-ui-v1.js", "issued-dashboard-v1.js", "dashboard-layout-v1.css",
     ):
         write_text(public / "assets" / name, (assets / name).read_text(encoding="utf-8"))
 
