@@ -5,7 +5,7 @@ const path = require('node:path');
 const vm = require('node:vm');
 const root = process.env.PERMIT_REPO_ROOT || path.resolve(__dirname, '..');
 
-async function dashboard(records, hash = '') {
+async function dashboard(records, hash = '', realGeography = false) {
   class Node {
     constructor(tag = 'div') { this.tagName = tag.toUpperCase(); this.children = []; this.events = {}; this.dataset = {}; this.value = ''; this.style = {}; }
     set textContent(value) { this.text = String(value); this.children = []; }
@@ -13,6 +13,11 @@ async function dashboard(records, hash = '') {
     append(...children) { this.children.push(...children); }
     replaceChildren(...children) { this.text = ''; this.children = children; }
     setAttribute(name, value) { this[name] = value; }
+    removeAttribute(name) { delete this[name]; }
+    classList = {add() {}, remove() {}};
+    scrollIntoView() {}
+    focus() { this.events.focus(); }
+    select() {}
     addEventListener(type, listener) { this.events[type] = listener; }
   }
   const nodes = new Map();
@@ -27,6 +32,11 @@ async function dashboard(records, hash = '') {
       ? {generated_at: '2026-12-12T12:00:00Z', permits: records} : {generated_at: '2026-12-12T12:00:00Z', sources: []}})});
   vm.runInContext(fs.readFileSync(path.join(root, 'dashboard-assets/permit-ui-v1.js'), 'utf8'), context);
   context.PermitUI = {...window.PermitUI, installDetails: getter => { details = getter; }, downloadCsv: (filename, headers, rows) => { exported = {filename, headers, rows}; }};
+  if (realGeography) {
+    for (const id of ['city-filter', 'county-filter']) get(id).id = id;
+    vm.runInContext(fs.readFileSync(path.join(root, 'dashboard-assets/permit-geography-v1.js'), 'utf8'), context);
+    context.PermitGeography = window.PermitGeography;
+  }
   vm.runInContext(fs.readFileSync(path.join(root, 'dashboard-assets/issued-dashboard-v1.js'), 'utf8'), context);
   await new Promise(resolve => setImmediate(resolve));
   return {get, geographic, details: key => details(key), exported: () => exported, fire(id, type = 'click') { get(id).events[type](); }};
@@ -139,4 +149,88 @@ test('direct legacy hashes open only the requested disclosure', async () => {
   assert.equal(b.get('coverage').open, undefined);
   assert.equal(b.get('collector-health').open, undefined);
   assert.equal(b.get('downloads').open, undefined);
+});
+
+function locationInput(b, name) {
+  const host = b.get(name + '-filter');
+  const [input, clear] = host.children[1].children;
+  const [list, status] = host.children[2].children;
+  const key = key => input.events.keydown({key, preventDefault() {}});
+  function search(value) { input.value = value; input.events.input(); }
+  function choose(value) { search(value); key('ArrowDown'); key('Enter'); }
+  return {input, clear, list, status, key, search, choose};
+}
+
+function checkExport(b, records) {
+  b.fire('export');
+  const output = b.exported();
+  const keys = Array.from(output.rows, row => row[output.headers.indexOf('key')]);
+  assert.deepEqual(keys.sort(), records.map(record => record.key).sort());
+  assert.ok(b.get('count').textContent.startsWith(records.length.toLocaleString() + ' matching issued permit'));
+}
+
+test('searchable locations preserve unknowns, join filters and export all pages', async () => {
+  const rows = JSON.parse(fs.readFileSync(path.join(root, 'data/permits.json'))).permits;
+  const b = await dashboard(rows, '', true);
+  const county = locationInput(b, 'county'), city = locationInput(b, 'city');
+  checkExport(b, rows);
+  assert.match(b.get('location-coverage').textContent, /lack a county/);
+  county.choose('dona ana');
+  assert.equal(county.input.value, 'Doña Ana County');
+  const countyRows = rows.filter(row => row.county === 'Doña Ana County');
+  assert.ok(countyRows.length > 25);
+  checkExport(b, countyRows);
+  city.choose('Las Cruces');
+  assert.equal(city.input.value, 'Las Cruces');
+  const cityRows = countyRows.filter(r => r.city === 'Las Cruces' ||
+    (!r.city && r.issuer === 'Las Cruces' && r.source_name === 'City of Las Cruces, Information Services BuildingPermits'));
+  checkExport(b, cityRows);
+  assert.ok(cityRows.some(r => r.permit_id === '26RB0506698' && r.issue_date === '2026-12-04'));
+  city.clear.events.click();
+  county.clear.events.click();
+  city.choose('Albuq');
+  const abq = rows.filter(row => row.city === 'Albuquerque');
+  assert.ok(abq.some(r => r.permit_id === 'BPR-2026-01052' && r.issue_date === '2026-12-02'));
+  checkExport(b, abq);
+  b.get('issuer').value = 'Santa Fe';
+  b.fire('issuer', 'input');
+  assert.ok(b.get('export').disabled);
+  b.fire('show-all');
+  assert.equal(city.input.value, '');
+  checkExport(b, rows);
+  county.choose('Santa Fe');
+  city.choose('Santa Fe');
+  checkExport(b, rows.filter(r => r.city === 'Santa Fe' && r.county === 'Santa Fe County'));
+  county.choose('San Juan');
+  assert.equal(city.input.value, '');
+  checkExport(b, rows.filter(r => r.county === 'San Juan County'));
+  b.fire('show-all');
+  assert.equal(county.input.value, '');
+  checkExport(b, rows);
+});
+
+test('same city name remains distinct across counties and an absent county', async () => {
+  const rows = ['West', 'East', null].map((county, i) => permit(i, {county, city: 'Town'}));
+  const b = await dashboard(rows, '', true);
+  const city = locationInput(b, 'city');
+  city.search('Town');
+  assert.equal(city.list.children.length, 3);
+  city.choose('TownEast');
+  checkExport(b, [rows[1]]);
+  city.search('not present');
+  city.key('Escape');
+  checkExport(b, [rows[1]]);
+  city.clear.events.click();
+  checkExport(b, rows);
+});
+
+test('only the reviewed City layer can supply Las Cruces when the reported city is missing', async () => {
+  const agency = {issuer: 'Las Cruces', city: null, county: 'Doña Ana County', state: 'NM'};
+  const records = [permit(1, {...agency, source_name: 'City of Las Cruces, Information Services BuildingPermits'}),
+    permit(2, {...agency, source_name: 'Unverified'}), permit(3, {...agency, city: 'Other city'})];
+  const b = await dashboard(records, '', true);
+  locationInput(b, 'city').choose('Las Cruces');
+  checkExport(b, [records[0]]);
+  assert.equal(b.exported().rows[0][b.exported().headers.indexOf('city')], null);
+  assert.equal(b.details(records[0].key).collectedRecord.city, null);
 });

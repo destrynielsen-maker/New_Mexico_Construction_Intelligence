@@ -31,6 +31,17 @@
   let publishedEnd = '';
   let page = 1;
   let loaded = false;
+  // The reviewed City GIS layer supplies the filter for legacy rows.
+  // Preserve missing city fields in the underlying record and downloads.
+  const cityForFilter = record => record.city || (record.issuer === 'Las Cruces' &&
+    record.source_name === 'City of Las Cruces, Information Services BuildingPermits' ? 'Las Cruces' : '');
+  const geography = PermitGeography.mount({
+    countyHost: element('county-filter'), cityHost: element('city-filter'),
+    getCounty: record => record.county,
+    getCity: cityForFilter,
+    getState: record => record.state,
+    onChange: () => render(true),
+  });
 
   function textNode(tag, text, className) {
     const node = document.createElement(tag);
@@ -202,7 +213,7 @@
         record.contractor, record.description].join(' ').toLowerCase();
       return terms.every(term => searchable.includes(term)) && (!issuer || record.issuer === issuer)
         && (!type || permitType(record) === type) && (!start || start <= record.issue_date)
-        && (!end || record.issue_date <= end);
+        && (!end || record.issue_date <= end) && geography.matches(record);
     }).sort((first, second) => compare(first, second) || first.key.localeCompare(second.key));
 
     renderSummary(matched);
@@ -303,6 +314,7 @@
     for (const id of ['search', 'issuer', 'type', 'period', 'start', 'end']) element(id).value = '';
     element('sort').value = 'newest';
     element('custom-dates').open = false;
+    geography.clear();
     render(true);
   });
   element('previous').addEventListener('click', () => { page -= 1; render(false); });
@@ -343,6 +355,12 @@
     snapshotDay = data.generated_at?.slice(0, 10);
     permits = data.permits.filter(record => record.record_kind === 'building_permit'
       && record.stage === 'issued' && record.issued_flag === true && issuedDate.test(record.issue_date));
+    geography.setRecords(permits);
+    const missing = field => permits.filter(row => !String(row[field] ?? '').trim()).length.toLocaleString();
+    element('location-coverage').textContent =
+      'Across all published permits, ' + missing('county') + ' lack a county and ' + missing('city') +
+      ' lack a city field. The Las Cruces filter also includes permits from its official City GIS layer. ' +
+      'Use Issuer to see all permits from an agency.';
     const dates = permits.map(record => record.issue_date).sort();
     publishedStart = dates[0] || '';
     publishedEnd = dates[dates.length - 1] || '';

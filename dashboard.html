@@ -8,6 +8,8 @@
 <link rel="stylesheet" href="assets/permit-ui-v1.css">
 <link rel="stylesheet" href="assets/dashboard-layout-v1.css">
 <script defer src="assets/permit-ui-v1.js"></script>
+<link rel="stylesheet" href="assets/permit-geography-v1.css">
+<script defer src="assets/permit-geography-v1.js"></script>
 <script defer src="assets/issued-dashboard-v1.js"></script>
 </head>
 <body class="permit-dashboard">
@@ -30,6 +32,8 @@
     <div class="filters permit-toolbar record-filters">
       <label for="search">Find a permit <input id="search" type="search" placeholder="Number, project, address, or firm"></label>
       <label>Issuer <select id="issuer"><option value="">All issuers</option></select></label>
+      <div id="county-filter"></div>
+      <div id="city-filter"></div>
       <label>Permit type <select id="type"><option value="">All types</option></select></label>
       <label>Issue period <select id="period">
         <option value="">All dates</option>
@@ -45,6 +49,7 @@
         <option value="issuer">Issuer</option>
       </select></label>
     </div>
+    <p id="location-coverage" class="muted"></p>
     <div class="filter-actions">
       <details id="custom-dates">
         <summary>Custom dates</summary>
