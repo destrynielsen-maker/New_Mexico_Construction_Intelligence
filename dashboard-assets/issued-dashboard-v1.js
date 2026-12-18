@@ -17,16 +17,28 @@
     issuer: (first, second) => first.issuer.localeCompare(second.issuer) || byPermit(first, second),
   };
   const sourceByIssuer = new Map();
+  const dollar = new Intl.NumberFormat('en-US', {style: 'currency', currency: 'USD'});
+  const snapshotTime = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'America/Denver', month: 'short', day: 'numeric', year: 'numeric',
+    hour: 'numeric', minute: '2-digit', timeZoneName: 'short',
+  });
+  const typeCards = [['single-family', 'SINGLE_FAMILY'], ['multifamily', 'MULTIFAMILY'], ['commercial', 'COMMERCIAL']];
+  const namedTypes = new Set(typeCards.map(([, type]) => type));
   let permits = [];
   let matched = [];
   let snapshotDay = '';
+  let publishedStart = '';
+  let publishedEnd = '';
   let page = 1;
   let loaded = false;
+  // The reviewed City GIS layer supplies the filter for legacy rows.
+  // Preserve missing city fields in the underlying record and downloads.
+  const cityForFilter = record => record.city || (record.issuer === 'Las Cruces' &&
+    record.source_name === 'City of Las Cruces, Information Services BuildingPermits' ? 'Las Cruces' : '');
   const geography = PermitGeography.mount({
     countyHost: element('county-filter'), cityHost: element('city-filter'),
     getCounty: record => record.county,
-    getCity: record => record.city || (record.issuer === 'Las Cruces' &&
-      record.source_name === 'City of Las Cruces, Information Services BuildingPermits' ? 'Las Cruces' : ''),
+    getCity: cityForFilter,
     getState: record => record.state,
     onChange: () => render(true),
   });
@@ -40,8 +52,8 @@
 
   function httpUrl(value) {
     try {
-      const url = new URL(value);
-      return ['https:', 'http:'].includes(url.protocol) ? url : null;
+      const safe = PermitUI.safeExternalUrl(value);
+      return safe ? new URL(safe) : null;
     } catch {
       return null;
     }
@@ -50,6 +62,8 @@
   function officialEvidence(record) {
     const url = httpUrl(record.source_url);
     if (!url) return null;
+    if (record.issuer === 'Rio Rancho' && url.origin === 'https://www.rrnm.gov'
+        && /^\/DocumentCenter\/View\/[1-9]\d*(?:\/[^/]+)?$/.test(url.pathname)) return url.href;
 
     // Civic Access links identify an individual permit by its official detail UUID.
     if (/^#\/permit\/[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}\/?$/i.test(url.hash)) return url.href;
@@ -64,6 +78,26 @@
     if (equality?.[1].replaceAll("''", "'") === record.permit_number) return url.href;
     if (socrata && url.searchParams.get('permit_number') === record.permit_number) return url.href;
     return null;
+  }
+
+  function officialAction(record) {
+    const evidence = officialEvidence(record);
+    const url = httpUrl(evidence || record.source_url);
+    if (!url) return {url: null, label: 'Official link unavailable', note: 'A stable official link was not provided in this published record.'};
+    if (!evidence && (url.searchParams.has('where') || url.searchParams.has('$where') || /^#\/permit\//i.test(url.hash))) {
+      return {url: null, label: 'Official record link unavailable', note: 'The published record link could not be matched to this permit. Review the collected fields and source information.'};
+    }
+    const report = /\.pdf$/i.test(url.pathname) || /\/(?:DocumentCenter\/View|Archive\/ViewFile\/Item)\//i.test(url.pathname)
+      || /\/Archive\.aspx$/i.test(url.pathname);
+    if (report) return {url: url.href, label: 'Open official report', individual: false,
+      note: url.hash.startsWith('#page=') ? `Report evidence is on page ${url.hash.slice(6)}. Find permit ${record.permit_number} on that page.`
+        : `This official report contains multiple records. Find permit ${record.permit_number} in the report.`};
+    if (evidence) return {url: url.href, label: 'Open official record', individual: true, note: ''};
+    if (/\.csv$/i.test(url.pathname)) return {url: url.href, label: 'Open official dataset', individual: false,
+      note: `An individual record URL is not provided. Find permit ${record.permit_number} in the official dataset.`};
+    const search = /search|SearchForm/i.test(url.href);
+    return {url: url.href, label: search ? 'Search official permits' : 'Open official source', individual: false,
+      note: `An individual record URL is not provided. Use permit ${record.permit_number} to locate the record at the source.`};
   }
 
   function evidenceLink(url, label) {
@@ -90,6 +124,12 @@
     return record.project_name || record.address || record.permit_number;
   }
 
+  function numberOrNull(value) {
+    if (typeof value !== 'number' && (typeof value !== 'string' || !value.trim())) return null;
+    const number = Number(value);
+    return Number.isFinite(number) ? number : null;
+  }
+
   function row(record) {
     const result = document.createElement('tr');
     result.dataset.permitKey = record.key;
@@ -100,13 +140,23 @@
     }
     if (record.contractor) site.append(textNode('div', record.contractor + ' · Reported contractor', 'record-context'));
 
-    const detail = textNode('a', record.permit_number);
+    const action = officialAction(record);
+    const permit = document.createElement('div');
+    permit.append(action.individual ? evidenceLink(action.url, record.permit_number) : textNode('span', record.permit_number));
+    const detail = textNode('a', 'View details');
     detail.href = PermitUI.detailHref(record.key);
-    const evidence = officialEvidence(record);
+    detail.setAttribute('aria-label', `View details for permit ${record.permit_number}`);
+    const detailLine = document.createElement('div');
+    detailLine.append(detail);
+    permit.append(detailLine);
+    const official = document.createElement('div');
+    official.append(action.url ? evidenceLink(action.url, action.label) : textNode('span', action.label));
+    if (!action.individual) official.append(textNode('div', action.note, 'record-context'));
+    const valuation = numberOrNull(record.valuation);
     const cells = [
-      ['Project or address', site], ['Issuer', record.issuer], ['Permit', detail],
+      ['Project or address', site], ['Issuer', record.issuer], ['Record', permit],
       ['Issued', record.issue_date], ['Permit type', permitType(record)],
-      ['Official evidence', evidence ? evidenceLink(evidence, 'Official record') : 'Unavailable']
+      ['Valuation', valuation == null ? 'Unknown' : dollar.format(valuation)], ['Official source', official],
     ];
     for (const [label, content] of cells) {
       const cell = document.createElement('td');
@@ -115,6 +165,37 @@
       result.append(cell);
     }
     return result;
+  }
+
+  function renderSummary(records) {
+    const totals = new Map();
+    let reportedCents = 0;
+    let reportedCount = 0;
+    let otherTypes = 0;
+    let otherResidential = 0;
+    for (const record of records) {
+      const type = record.classification;
+      totals.set(type, (totals.get(type) || 0) + 1);
+      if (!namedTypes.has(type)) otherTypes += 1;
+      if (type === 'RESIDENTIAL') otherResidential += 1;
+      const valuation = numberOrNull(record.valuation);
+      if (valuation != null) {
+        reportedCents += Math.round(valuation * 100);
+        reportedCount += 1;
+      }
+    }
+    element('matching').textContent = records.length.toLocaleString();
+    for (const [id, type] of typeCards) element(id).textContent = (totals.get(type) || 0).toLocaleString();
+    element('other-type-card').hidden = otherTypes === 0;
+    element('other-type').textContent = otherTypes.toLocaleString();
+    element('other-type-label').textContent = otherTypes === otherResidential ? 'Other residential' : 'Other or unspecified';
+    const otherBreakdown = element('other-type-breakdown');
+    otherBreakdown.textContent = otherResidential && otherTypes > otherResidential
+      ? otherResidential.toLocaleString() + ' broadly residential · '
+        + (otherTypes - otherResidential).toLocaleString() + ' other or unspecified' : '';
+    element('valuation').textContent = reportedCount ? dollar.format(reportedCents / 100) : '—';
+    element('valuation-coverage').textContent = 'Value reported for ' + reportedCount.toLocaleString()
+      + ' of ' + records.length.toLocaleString() + ' records';
   }
 
   function render(resetPage) {
@@ -135,18 +216,21 @@
         && (!end || record.issue_date <= end) && geography.matches(record);
     }).sort((first, second) => compare(first, second) || first.key.localeCompare(second.key));
 
+    renderSummary(matched);
     const pages = Math.max(1, Math.ceil(matched.length / pageSize));
     page = Math.min(pages, page);
     const offset = (page - 1) * pageSize;
     const rows = matched.slice(offset, offset + pageSize);
     element('records').replaceChildren(...rows.map(row));
     const count = matched.length.toLocaleString();
-    element('count').textContent = invalidRange ? 'Choose an end date on or after the start date.'
-      : matched.length ? `${count} matching ${matched.length === 1 ? 'permit' : 'permits'}`
-      : 'No published issued permits match these filters.';
+    const first = matched.length ? offset + 1 : 0;
+    const last = offset + rows.length;
+    element('count').textContent = `${count} matching issued permits · Showing ${first.toLocaleString()}–${last.toLocaleString()}`
+      + (invalidRange ? '. Choose an end date on or after the start date.' : '');
     element('window').textContent = start && end ? `Official issue dates ${start} to ${end}`
       : start ? `Official issue dates on or after ${start}`
-      : end ? `Official issue dates on or before ${end}` : 'All published official issue dates';
+      : end ? `Official issue dates on or before ${end}`
+      : publishedStart ? `All published official issue dates (${publishedStart} to ${publishedEnd})` : 'All published official issue dates; no records available';
     element('export').disabled = matched.length === 0;
     element('pager').hidden = pages === 1;
     element('position').textContent = `Page ${page} of ${pages}`;
@@ -159,7 +243,9 @@
     if (!period) {
       element('start').value = '';
       element('end').value = '';
-    } else if (period !== 'custom' && snapshotDay) {
+    } else if (period === 'custom') {
+      element('custom-dates').open = true;
+    } else if (snapshotDay) {
       const end = new Date(snapshotDay + 'T00:00:00Z');
       const start = new Date(end);
       start.setUTCDate(end.getUTCDate() - Number(period) + 1);
@@ -177,6 +263,12 @@
     }
   }
 
+  function factList(facts) {
+    const list = document.createElement('dl');
+    for (const [label, value] of facts) list.append(textNode('dt', label), textNode('dd', value ?? 'Unavailable'));
+    return list;
+  }
+
   function updateHealth(status, generatedAt) {
     const statuses = status.source_health || status.sources || [];
     for (const source of statuses) {
@@ -186,19 +278,22 @@
       details.open = source.status !== 'successful' || source.freshness === 'stale';
       const state = {failed: 'Latest collection failed', successful: 'Latest collection succeeded', partial: 'Partial coverage'};
       details.append(textNode('summary', `${source.issuer} · ${state[source.status] || 'Collection status unavailable'}`));
-      const list = document.createElement('dl');
-      const facts = [
-        ['Scope', source.record_kind === 'building_permit' ? 'Building permits' : 'Reported issuer scope'],
+      details.append(factList([
         ['Latest official issue', source.latest_official_record_date], ['Freshness', source.freshness],
         ['Last attempt', source.last_attempt_at], ['Last success', source.last_successful_refresh],
-        ['Retained records', source.retained_count], ['Coverage start', source.coverage_start],
-        ['Coverage end', source.coverage_end], ['Coverage', source.limitation]
-      ];
-      for (const [label, value] of facts) list.append(textNode('dt', label), textNode('dd', value ?? 'Unavailable'));
-      details.append(list);
-      const url = httpUrl(source.source_url);
-      if (url) details.append(evidenceLink(url.href, 'Source information'));
+      ]));
       element('sources').append(details);
+
+      const coverage = document.createElement('details');
+      coverage.className = 'source-status';
+      coverage.append(textNode('summary', source.issuer), factList([
+        ['Scope', source.record_kind === 'building_permit' ? 'Building permits' : 'Reported issuer scope'],
+        ['Retained records', source.retained_count], ['Coverage start', source.coverage_start],
+        ['Coverage end', source.coverage_end], ['Coverage', source.limitation],
+      ]));
+      const url = httpUrl(source.source_url);
+      if (url) coverage.append(evidenceLink(url.href, 'Source information'));
+      element('source-coverage').append(coverage);
     }
     const changed = status.generated_at !== generatedAt && generatedAt;
     element('health').textContent = `${changed ? 'Permit and health snapshots have different timestamps. ' : ''}Health snapshot ${status.generated_at || 'unavailable'}.`;
@@ -215,6 +310,13 @@
     render(true);
   });
   element('period').addEventListener('input', filterPeriod);
+  element('show-all').addEventListener('click', () => {
+    for (const id of ['search', 'issuer', 'type', 'period', 'start', 'end']) element(id).value = '';
+    element('sort').value = 'newest';
+    element('custom-dates').open = false;
+    geography.clear();
+    render(true);
+  });
   element('previous').addEventListener('click', () => { page -= 1; render(false); });
   element('next').addEventListener('click', () => { page += 1; render(false); });
   element('export').addEventListener('click', () => {
@@ -223,14 +325,30 @@
       matched.map(record => csvFields.map(field => csvValue(record[field]))));
   });
 
+  function openLinkedDisclosure() {
+    const section = window.location.hash.slice(1);
+    if (['coverage', 'collector-health', 'downloads', 'subscriptions'].includes(section)) element(section).open = true;
+  }
+
+  window.addEventListener('hashchange', openLinkedDisclosure);
+  openLinkedDisclosure();
+
   const permitRequest = fetchJson('data/permits.json');
   const healthRequest = fetchJson('data/sources.json');
   Promise.allSettled([permitRequest, healthRequest]).then(([dataResult, statusResult]) => {
     const data = dataResult.value;
     const status = statusResult.value;
     if (status) updateHealth(status, data?.generated_at);
-    else element('health').textContent = 'The source-health snapshot could not be loaded.';
+    else {
+      element('health').textContent = 'The source-health snapshot could not be loaded.';
+      element('source-coverage').textContent = 'The source-coverage snapshot could not be loaded.';
+    }
+    const observed = new Date(data?.generated_at || '');
+    const time = element('updated');
+    time.textContent = Number.isNaN(observed.getTime()) ? 'Unavailable' : snapshotTime.format(observed);
+    if (!Number.isNaN(observed.getTime())) time.setAttribute('datetime', data.generated_at);
     if (!Array.isArray(data?.permits)) {
+      element('published').textContent = 'Published permit count unavailable.';
       element('count').textContent = 'The published permit data could not be loaded.';
       return;
     }
@@ -238,21 +356,34 @@
     permits = data.permits.filter(record => record.record_kind === 'building_permit'
       && record.stage === 'issued' && record.issued_flag === true && issuedDate.test(record.issue_date));
     geography.setRecords(permits);
+    const missing = field => permits.filter(row => !String(row[field] ?? '').trim()).length.toLocaleString();
+    element('location-coverage').textContent =
+      'Across all published permits, ' + missing('county') + ' lack a county and ' + missing('city') +
+      ' lack a city field. The Las Cruces filter also includes permits from its official City GIS layer. ' +
+      'Use Issuer to see all permits from an agency.';
+    const dates = permits.map(record => record.issue_date).sort();
+    publishedStart = dates[0] || '';
+    publishedEnd = dates[dates.length - 1] || '';
+    element('published').textContent = permits.length.toLocaleString() + ' published issued permits';
+    if (data.permits.length !== permits.length) element('published').textContent += ` · ${(data.permits.length - permits.length).toLocaleString()} other published records outside issued-permit scope`;
+    element('show-all').disabled = false;
     const recordsByKey = new Map(permits.map(record => [record.key, record]));
     addChoices('issuer', [...sourceByIssuer.keys(), ...permits.map(record => record.issuer)]);
     addChoices('type', permits.map(permitType));
     PermitUI.installDetails(key => {
       const record = recordsByKey.get(key);
       if (!record) return null;
+      const action = officialAction(record);
       return {
         title: permitTitle(record), issuer: record.issuer, id: record.permit_number,
         classification: permitType(record), milestone: 'Issued', officialDate: record.issue_date,
         address: record.address, units: record.units, valuation: record.valuation,
-        description: record.description, evidenceUrl: officialEvidence(record),
-        sourceUrl: officialEvidence(record)
-          ? sourceByIssuer.get(record.issuer)?.source_url : record.source_url || sourceByIssuer.get(record.issuer)?.source_url,
+        description: record.description, evidenceUrl: action.url, evidenceLabel: action.label,
+        sourceUrl: sourceByIssuer.get(record.issuer)?.source_url,
+        sourceLabel: 'Open source information', linkNote: action.note, collectedRecord: record,
         parties: record.contractor ? [{name: record.contractor, role: 'Reported contractor'}] : [],
-        facts: [['Source status', record.source_status], ['First observed', record.first_observed_at]]
+        facts: [['Source status', record.source_status], ['First observed', record.first_observed_at],
+          ['Last observed', record.last_observed_at], ['Record ID', record.key]]
       };
     });
     loaded = true;
